@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="28" viewBox="0 0 216 28">
+  <defs>
+    <path id="rhombus" d="M-2-12H2V-9H5V-6H8V-3H11V3H8V6H5V9H2V12H-2V9H-5V6H-8V3H-11V-3H-8V-6H-5V-9H-2Z"/>
+    <g id="wing">
+      <path d="M0 14H13M17 14H28" stroke="#e4bc3f"/>
+      <path d="M10 14L15 9L20 14L15 19Z" fill="#e4bc3f"/>
+      <g fill="#b2332c">
+        <use href="#rhombus" transform="translate(36 14) scale(.64)"/>
+        <path d="M47 6H53V9H56V12H60V9H63V6H69V9H66V12H63V16H66V19H69V22H63V19H60V16H56V19H53V22H47V19H50V16H53V12H50V9H47Z"/>
+        <path d="M82 4H86V7H89V10H92V13H95V15H92V18H89V21H86V24H82V21H85V18H88V15H91V13H88V10H85V7H82Z"/>
+      </g>
+      <use href="#rhombus" transform="translate(76 14) scale(.6)" fill="#234168"/>
+      <path d="M34 12H38V16H34ZM74 12H78V16H74Z" fill="#fff8f1"/>
+    </g>
+  </defs>
+  <use href="#wing"/>
+  <use href="#wing" transform="translate(216 0) scale(-1 1)"/>
+  <use href="#rhombus" x="108" y="14" fill="#b2332c"/>
+  <use href="#rhombus" transform="translate(108 14) scale(.51)" fill="#fff8f1"/>
+  <path d="M106 12H110V16H106Z" fill="#e4bc3f"/>
+</svg>

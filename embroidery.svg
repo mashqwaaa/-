@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
+  <!-- Each 32-unit corner stays intact while the 80-unit ribbons repeat. -->
+  <defs>
+    <path id="diamond" d="M-3-9H3V-6H6V-3H9V3H6V6H3V9H-3V6H-6V3H-9V-3H-6V-6H-3Z"/>
+    <path id="cross" fill="#fff8f1" d="M-14-11H-6V-7H-2V-3H2V-7H6V-11H14V-7H10V-3H6V3H10V7H14V11H6V7H2V3H-2V7H-6V11H-14V7H-10V3H-6V-3H-10V-7H-14Z"/>
+    <g id="edge">
+      <path d="M2 32V2H32M30 32V30H32M32 2H112M32 30H112" stroke="#e4bc3f" stroke-width="2" fill="none"/>
+      <use href="#diamond" x="16" y="16" fill="#fff8f1"/>
+      <path d="M13 13H19V19H13Z" fill="#e4bc3f"/>
+      <use href="#cross" x="52" y="16"/>
+      <use href="#diamond" x="72" y="16" fill="#e4bc3f"/>
+      <path d="M69 13H75V19H69Z" fill="#234168"/>
+      <use href="#cross" x="92" y="16"/>
+      <path fill="#fff8f1" d="M32 11H35V14H38V18H35V21H32ZM112 11H109V14H106V18H109V21H112Z"/>
+    </g>
+  </defs>
+  <use href="#edge"/>
+  <use href="#edge" transform="rotate(90 72 72)"/>
+  <use href="#edge" transform="rotate(180 72 72)"/>
+  <use href="#edge" transform="rotate(270 72 72)"/>
+</svg>

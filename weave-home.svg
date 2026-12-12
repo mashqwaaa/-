@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="32" viewBox="0 0 160 32" shape-rendering="crispEdges">
+<path fill="#b2332c" d="M0 0H160V32H0Z"/>
+<path stroke="#e4bc3f" stroke-width="1" d="M0 1.5H160M0 30.5H160"/>
+<defs>
+ <path id="petal" d="M0 10H4V6H8V2H12V-2H8V-6H4V-10H0V-14H8V-10H12V-6H16V-10H20V-14H28V-10H24V-6H20V-2H16V2H20V6H24V10H28V14H20V10H16V6H12V10H8V14H0Z"/>
+ <path id="diamond" d="M-3 -9H3V-6H6V-3H9V3H6V6H3V9H-3V6H-6V3H-9V-3H-6V-6H-3Z"/>
+ <g id="pair">
+  <use href="#petal" fill="#fff8f1" transform="translate(6 16) scale(1 .8)"/>
+  <use href="#diamond" transform="translate(40 16)" fill="#e4bc3f"/>
+  <path fill="#234168" d="M37 13H43V19H37Z"/>
+  <path fill="#fff8f1" d="M-3 13H3V19H-3Z"/>
+ </g>
+</defs>
+<use href="#pair"/>
+<use href="#pair" x="40"/>
+<use href="#pair" x="80"/>
+<use href="#pair" x="120"/>
+<use href="#diamond" x="80" y="16" fill="#234168"/>
+<use href="#diamond" x="0" y="16" fill="#234168"/>
+<use href="#diamond" x="160" y="16" fill="#234168"/>
+<path fill="#fff8f1" d="M0 13H3V19H0ZM77 13H83V19H77ZM157 13H160V19H157Z"/>
+</svg>
